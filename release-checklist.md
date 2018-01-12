@@ -1,0 +1,11 @@
+- [ ] Update NEWS.md
+- [ ] Update version number
+- [ ] Prepare offline distribution
+  - Use script `build_tools/release/prepare_offline_distribution.sh`
+  - Zip file should be less than 10 MByte, otherwise some components have to be removed
+- [ ] Make release on Github
+- [ ] Upload to mloss.org
+- [ ] Upload new docker image
+- [ ] Upload new documentation
+- [ ] Post-release procedure
+  - Set new version number in master branch of bolero
