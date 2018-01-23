@@ -9,8 +9,8 @@
   - `docker build -t bolero:latest .`
   - `docker login`
   - `docker tag bolero:latest af01/bolero:latest`
-  - `docker push af01/bolero:latest`
   - `docker tag bolero:latest af01/bolero:<version>`
+  - `docker push af01/bolero:latest`
   - `docker push af01/bolero:<version>`
 - [ ] Upload new documentation
 - [ ] Post-release procedure
