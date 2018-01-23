@@ -6,6 +6,12 @@
 - [ ] Make release on Github
 - [ ] Upload to mloss.org
 - [ ] Upload new docker image
+  - `docker build -t bolero:latest .`
+  - `docker login`
+  - `docker tag bolero:latest af01/bolero:latest`
+  - `docker push af01/bolero:latest`
+  - `docker tag bolero:latest af01/bolero:<version>`
+  - `docker push af01/bolero:<version>`
 - [ ] Upload new documentation
 - [ ] Post-release procedure
   - Set new version number in master branch of bolero
