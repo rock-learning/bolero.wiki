@@ -2,6 +2,7 @@
 - [ ] Update version number
 - [ ] Prepare offline distribution
   - Use script `build_tools/release/prepare_offline_distribution.sh`
+  - You can use `build_tools/release/test_release.sh` to test the release
   - Zip file should be less than 10 MByte, otherwise some components have to be removed
 - [ ] Make release on Github
 - [ ] Upload to mloss.org
