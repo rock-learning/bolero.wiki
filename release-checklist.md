@@ -6,7 +6,7 @@
   - Zip file should be less than 10 MByte, otherwise some components have to be removed
 - [ ] Make release on Github
 - [ ] Upload to mloss.org (only @AlexanderFabisch can do this at the moment)
-- [ ] Upload new docker image
+- [ ] Upload new docker image, run the following commands in `docker/`
   - `docker build -t bolero:latest .`
   - `docker login`
   - `docker tag bolero:latest af01/bolero:latest`
