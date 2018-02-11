@@ -5,7 +5,7 @@
   - You can use `build_tools/release/test_release.sh` to test the release
   - Zip file should be less than 10 MByte, otherwise some components have to be removed
 - [ ] Make release on Github
-- [ ] Upload to mloss.org
+- [ ] Upload to mloss.org (only @AlexanderFabisch can do this at the moment)
 - [ ] Upload new docker image
   - `docker build -t bolero:latest .`
   - `docker login`
