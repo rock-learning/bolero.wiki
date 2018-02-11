@@ -7,7 +7,7 @@
 - [ ] Make release on Github
 - [ ] Upload to mloss.org (only @AlexanderFabisch can do this at the moment)
 - [ ] Upload new docker image, run the following commands in `docker/`
-  - `docker build -t bolero:latest .`
+  - `docker build -t bolero:latest .` (`--no-cache` might be necessary)
   - `docker login`
   - `docker tag bolero:latest af01/bolero:latest`
   - `docker tag bolero:latest af01/bolero:<version>`
