@@ -14,5 +14,7 @@
   - `docker push af01/bolero:latest`
   - `docker push af01/bolero:<version>`
 - [ ] Upload new documentation
+  - Run `make github` in `doc/` (you need ghp-import for this, install with `pip install ghp-import`)
+  - Push branch `gh-pages` to this repository
 - [ ] Post-release procedure
   - Set new version number in master branch of bolero
